@@ -1,0 +1,15 @@
+// lateralus-gh-action/main.ltl
+//
+// GitHub Action that compiles and tests Lateralus projects.
+//
+// This is an early skeleton — contribution is welcome! See the
+// README for build instructions.
+
+import std::io
+import std::fmt
+
+pub fn main(args: [str]) -> Int {
+    io::println("lateralus-gh-action v0.1.0")
+    io::println("GitHub Action that compiles and tests Lateralus projects.")
+    0
+}
